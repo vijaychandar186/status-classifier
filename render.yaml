@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: status-classifier
+    env: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /docs
+    envVars:
+      - key: PORT
+        value: 8000
